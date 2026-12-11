@@ -1,0 +1,41 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/marketyn",
+      "destination": "https://ig.me/m/marketynia",
+      "permanent": false
+    },
+    {
+      "source": "/vendsait",
+      "destination": "https://ig.me/m/vendsait",
+      "permanent": false
+    },
+    {
+      "source": "/dm",
+      "destination": "https://ig.me/m/sancs_ai",
+      "permanent": false
+    },
+    {
+      "source": "/instagram",
+      "destination": "https://www.instagram.com/sancs_ai/",
+      "permanent": false
+    },
+    {
+      "source": "/ig-marketyn",
+      "destination": "https://www.instagram.com/marketynia/",
+      "permanent": false
+    },
+    {
+      "source": "/ig-vendsait",
+      "destination": "https://www.instagram.com/vendsait/",
+      "permanent": false
+    },
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/5519974210646",
+      "permanent": false
+    }
+  ]
+}
