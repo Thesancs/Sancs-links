@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#08080C">
 <title>Sancs AI Links</title>
-<meta name="claude:search" content="Página de links da SANCS no visual da marca: fundo preto profundo, violeta frio e a logo SANCS com os dois Ss de singularidade. Abre com um vídeo de retrato e mostra dois botões grandes, Marketyn e Vendsait, que abrem o direct do Instagram de cada marca, mais atalhos para WhatsApp e Instagram. Link na bio, linktree.">
+<meta name="claude:search" content="Página de links da SANCS no visual da marca: fundo preto profundo, violeta frio, botões de vidro fosco e a logo SANCS com os dois Ss de singularidade. Abre com um vídeo de retrato e mostra dois botões grandes, Marketyn e Vendsait, que abrem o direct do Instagram de cada marca, mais atalhos para WhatsApp e Instagram. Link na bio, linktree.">
 <meta name="description" content="Marketyn, sua agência completa com IA. Vendsait, sites na hora e sem código.">
 <meta property="og:title" content="Sancs AI">
 <meta property="og:description" content="Marketyn, sua agência completa com IA. Vendsait, sites na hora e sem código.">
@@ -35,7 +35,11 @@ h1,p{margin:0}
 main{position:relative;padding:0 16px calc(24px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto}
 .logo{display:block;width:180px;height:auto;margin:4px auto 14px}
 h1{font:500 14px/1.3 "Space Grotesk",sans-serif;color:var(--si);text-align:center;margin:0 0 16px}
-.app{display:flex;align-items:center;gap:12px;min-height:80px;padding:14px 16px 14px 20px;border-radius:8px;color:var(--al);background:var(--dm);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
+/* vidro SANCS: Dark Matter translúcido sobre um campo violeta */
+main{isolation:isolate}
+main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60px;height:300px;background:radial-gradient(42% 46% at 20% 45%,rgba(112,71,235,.8),transparent 70%),radial-gradient(36% 44% at 84% 30%,rgba(167,139,250,.5),transparent 70%);filter:blur(20px);pointer-events:none}
+.glass{background:linear-gradient(160deg,rgba(244,243,248,.12),rgba(23,23,31,.35) 65%);border:1px solid rgba(244,243,248,.16);box-shadow:inset 0 1px 0 rgba(244,243,248,.22);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
+.app{display:flex;align-items:center;gap:12px;min-height:80px;padding:14px 16px 14px 20px;border-radius:8px;color:var(--al);text-decoration:none;transition:border-color .2s,transform .2s}
 .app+.app{margin-top:12px}
 .app span{flex:1;min-width:0}
 .app img{display:block;width:auto;height:26px;max-width:100%}
@@ -44,9 +48,10 @@ h1{font:500 14px/1.3 "Space Grotesk",sans-serif;color:var(--si);text-align:cente
 .go svg{width:18px;height:18px}
 .app:active{transform:scale(.98)}
 .me{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
-.me a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:8px;color:var(--al);background:var(--dm);border:1px solid var(--line);text-decoration:none;font-size:14px;transition:border-color .2s}
+.me a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:8px;color:var(--al);text-decoration:none;font-size:14px;transition:border-color .2s}
 .me svg{width:22px;height:22px;color:var(--sp)}
-@media (hover:hover){.app:hover,.me a:hover{border-color:var(--vi)}}
+@media (hover:hover){.app:hover,.me a:hover{border-color:rgba(167,139,250,.6)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:var(--dm)}}
 @media (min-width:520px) and (max-width:899px){.film video,.film img{top:0}.film{width:min(520px,100%);margin:auto;height:clamp(340px,100svh - 380px,693px)}}
 @media (min-width:900px){
  body{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:100vh}
@@ -73,18 +78,18 @@ h1{font:500 14px/1.3 "Space Grotesk",sans-serif;color:var(--si);text-align:cente
   <img class="logo" src="sancs.svg" width="180" height="26" alt="SANCS">
   <h1>Conheça minhas ferramentas</h1>
 
-  <a class="app" href="/marketyn">
+  <a class="app glass" href="/marketyn">
     <span><img src="marketyn.svg" alt="Marketyn"><b>Sua agência de marketing com IA</b></span>
     <i class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
   </a>
-  <a class="app" href="/vendsait">
+  <a class="app glass" href="/vendsait">
     <span><img src="vendsait.svg" alt="Vendsait"><b>Sites na hora, sem código</b></span>
     <i class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
   </a>
 
   <div class="me">
-    <a href="/whatsapp" aria-label="Falar comigo no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.3-.4.5-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4-.1.6.6 1 1.4 1.8 2.4 2.4.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .6-.2 1.3-.7 1.7-.6.5-1.4.6-2.2.4-1.6-.4-3.1-1.4-4.3-2.6s-2.2-2.7-2.6-4.3c-.2-.8 0-1.6.6-2.1z"/></svg>WhatsApp</a>
-    <a href="/instagram" aria-label="Meu Instagram, @sancs_ai"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+    <a class="glass" href="/whatsapp" aria-label="Falar comigo no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.3-.4.5-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4-.1.6.6 1 1.4 1.8 2.4 2.4.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .6-.2 1.3-.7 1.7-.6.5-1.4.6-2.2.4-1.6-.4-3.1-1.4-4.3-2.6s-2.2-2.7-2.6-4.3c-.2-.8 0-1.6.6-2.1z"/></svg>WhatsApp</a>
+    <a class="glass" href="/instagram" aria-label="Meu Instagram, @sancs_ai"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a>
   </div>
 </main>
 
