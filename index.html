@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#08080C">
 <title>Sancs AI Links</title>
-<meta name="claude:search" content="Página de links da SANCS no visual da marca: fundo preto profundo, violeta frio, botões de vidro fosco sobre um buraco negro violeta animado e a logo SANCS com os dois Ss de singularidade. Abre com um vídeo de retrato e mostra dois botões grandes, Marketyn e Vendsait, que abrem o direct do Instagram de cada marca, mais atalhos para WhatsApp e Instagram. Link na bio, linktree.">
+<meta name="claude:search" content="Página de links da SANCS: fundo preto, retrato do fundador com um buraco negro animado atrás da cabeça, misturando o roxo da Marketyn e o rosa da Vendsait, com órbitas e partículas caindo. Abaixo, botões de vidro fosco da Marketyn e da Vendsait, que abrem o direct do Instagram, e atalhos para WhatsApp e Instagram. Link na bio, linktree.">
 <meta name="description" content="Marketyn, sua agência completa com IA. Vendsait, sites na hora e sem código.">
 <meta property="og:title" content="Sancs AI">
 <meta property="og:description" content="Marketyn, sua agência completa com IA. Vendsait, sites na hora e sem código.">
@@ -24,28 +24,25 @@ h1,p{margin:0}
 :focus-visible{outline:2px solid var(--sp);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 
-/* buraco negro animado ao fundo */
-html,body{background:var(--eh)}
-body{position:relative;isolation:isolate}
-.bh{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bh img{position:absolute;left:0;top:0;width:1536px;height:1024px;max-width:none;transform-origin:0 0;opacity:0;transition:opacity .8s;-webkit-mask-image:linear-gradient(to bottom,#000 86%,transparent),linear-gradient(to right,transparent,#000 18%,#000 82%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,#000 86%,transparent),linear-gradient(to right,transparent,#000 18%,#000 82%,transparent);mask-composite:intersect}
-.bh.on img{opacity:1}
-.bh canvas{position:absolute;left:0;top:0;width:100%;height:100%}
-.film{z-index:1}
 
-.film{position:relative;height:clamp(280px,100svh - 450px,128vw);overflow:hidden}
-.film video,.film img{position:absolute;left:0;top:-5vw;width:100%;height:auto;aspect-ratio:3/4;display:block}
-.film img{opacity:0;transition:opacity .3s}
-.film.done img{opacity:1}
+.film{position:relative;height:clamp(290px,100svh - 340px,128vw);overflow:hidden}
+.film video,.film .stage{position:absolute;left:0;top:-5vw;width:100%;height:auto;aspect-ratio:3/4;display:block}
+/* palco da foto: fundo da capa -> buraco negro animado -> recorte da pessoa */
+.stage{opacity:0;transition:opacity .3s;overflow:hidden;isolation:isolate}
+.film.done .stage{opacity:1}
+.stage>*{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.stage .bhimg{width:1536px;height:1024px;max-width:none;transform-origin:0 0;mix-blend-mode:screen;opacity:.72;-webkit-mask-image:radial-gradient(42% 60% at 50.3% 84%,#000 40%,transparent 100%),linear-gradient(#000 84%,transparent 95%);-webkit-mask-composite:source-in;mask-image:radial-gradient(42% 60% at 50.3% 84%,#000 40%,transparent 100%),linear-gradient(#000 84%,transparent 95%);mask-composite:intersect}
+.stage canvas{mix-blend-mode:screen}
 .film::after{content:"";position:absolute;inset:auto 0 0;height:110px;background:linear-gradient(transparent,var(--eh));pointer-events:none}
 .again{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .again:focus-visible{outline-offset:-6px}
 
-main{position:relative;padding:0 16px calc(120px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto}
+main{position:relative;padding:0 16px calc(24px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto}
 .logo{display:block;width:180px;height:auto;margin:4px auto 14px}
 h1{font:500 14px/1.3 "Space Grotesk",sans-serif;color:var(--si);text-align:center;margin:0 0 16px}
 /* vidro SANCS: Dark Matter translúcido sobre um campo violeta */
 main{isolation:isolate}
+main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60px;height:300px;background:radial-gradient(40% 46% at 22% 45%,rgba(126,17,230,.55),transparent 70%),radial-gradient(36% 44% at 80% 60%,rgba(255,0,102,.38),transparent 70%);filter:blur(22px);pointer-events:none}
 .glass{background:linear-gradient(160deg,rgba(244,243,248,.12),rgba(23,23,31,.35) 65%);border:1px solid rgba(244,243,248,.16);box-shadow:inset 0 1px 0 rgba(244,243,248,.22);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
 .app{display:flex;align-items:center;gap:12px;min-height:80px;padding:14px 16px 14px 20px;border-radius:8px;color:var(--al);text-decoration:none;transition:border-color .2s,transform .2s}
 .app+.app{margin-top:12px}
@@ -60,11 +57,11 @@ main{isolation:isolate}
 .me svg{width:22px;height:22px;color:var(--sp)}
 @media (hover:hover){.app:hover,.me a:hover{border-color:rgba(167,139,250,.6)}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:var(--dm)}}
-@media (min-width:520px) and (max-width:899px){.film video,.film img{top:0}.film{width:min(520px,100%);margin:auto;height:clamp(340px,100svh - 380px,693px)}}
+@media (min-width:520px) and (max-width:899px){.film video,.film .stage{top:0}.film{width:min(520px,100%);margin:auto;height:clamp(340px,100svh - 380px,693px)}}
 @media (min-width:900px){
  body{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:100vh}
  .film{height:100vh}
- .film video,.film img{left:50%;top:50%;width:min(100%,75vh);transform:translate(-50%,-50%);-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent)}
+ .film video,.film .stage{left:50%;top:50%;width:min(100%,75vh);transform:translate(-50%,-50%);-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent)}
  main{width:100%;margin:0;padding:0 40px 0 0;max-width:560px}
  .logo{margin:0 0 20px;width:220px}
  h1{text-align:left;font-size:18px;margin-bottom:24px}
@@ -75,12 +72,16 @@ main{isolation:isolate}
 </style>
 </head>
 <body>
-<div class="bh" id="bh" aria-hidden="true"><img src="buraco-negro.webp" alt="" width="1536" height="1024" decoding="async"><canvas id="bhc"></canvas></div>
 <div class="film" id="film">
   <video id="v" muted playsinline preload="auto" src="abertura.mp4" aria-hidden="true" tabindex="-1"></video>
-  <img src="capa.jpg" width="1080" height="1440" alt="Retrato do Glauber em preto e branco, iluminado de roxo e rosa, com o nome Sancs AI em letras grandes atrás dele">
+  <div class="stage" id="stage">
+    <img src="capa.jpg" width="1080" height="1440" alt="Retrato do Glauber em preto e branco, iluminado de roxo e rosa, com o nome Sancs AI em letras grandes atrás dele">
+    <img class="bhimg" src="buraco-negro.webp" width="1536" height="1024" alt="" aria-hidden="true">
+    <canvas id="bhc" aria-hidden="true"></canvas>
+    <img src="retrato.webp" width="1080" height="1440" alt="" aria-hidden="true">
+  </div>
   <button class="again" id="again" type="button" aria-label="Ver a abertura de novo"></button>
-  <noscript><style>.film img{opacity:1}</style></noscript>
+  <noscript><style>.film .stage{opacity:1}</style></noscript>
 </div>
 
 <main id="links">
@@ -117,66 +118,60 @@ document.getElementById('again').addEventListener('click',()=>{film.classList.re
 
 <script>
 {
-/* Buraco negro: a imagem do EscalAds recolorida no violeta SANCS + canvas com órbitas, anel de fótons e matéria caindo.
-   Coordenadas no espaço da imagem (1536x1024): centro do horizonte (772,850), raio ~90, disco em y=882. */
-const box=document.getElementById('bh'),img=box.querySelector('img'),cv=document.getElementById('bhc'),x=cv.getContext('2d');
-const CX=772,CY=850,R=90,DISK=882;
+/* Buraco negro atrás da foto: imagem do EscalAds recolorida (roxo Marketyn -> rosa Vendsait), em "screen" sobre o fundo
+   da capa e por baixo do recorte da pessoa. Coordenadas do buraco negro na imagem 1536x1024: centro (772,850), raio 90,
+   disco em y=882. Na capa 1080x1440 ele fica atrás da cabeça, em (540,470), ampliado K vezes. */
+const stage=document.getElementById('stage'),img=stage.querySelector('.bhimg'),cv=document.getElementById('bhc'),x=cv.getContext('2d');
+const CX=772,CY=850,R=90,DISK=882,AX=540,AY=545,K=2.3;
+const PU=[126,17,230],PI=[255,0,102];
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let s=1,ox=0,oy=0,dpr=1,W=0,H=0;
-const P=Array.from({length:110},()=>spawn(true));
-function spawn(any){const rx=any?110+Math.random()*560:520+Math.random()*160;return{rx,a:Math.random()*Math.PI*2,tilt:.16+Math.random()*.1,sz:.6+Math.random()*1.6,hue:Math.random()}}
+let q=1,ox=0,oy=0,dpr=1,W=0,H=0;
+const rgba=(t,a)=>`rgba(${PU.map((c,i)=>Math.round(c+(PI[i]-c)*t)).join(',')},${a})`;
+const P=Array.from({length:90},()=>spawn(true));
+function spawn(any){return{rx:any?110+Math.random()*290:330+Math.random()*80,a:Math.random()*Math.PI*2,tilt:.16+Math.random()*.1,sz:.7+Math.random()*1.4,w:Math.random()<.25}}
 function place(){
-  const cards=document.querySelectorAll('.app,.me a');if(!cards.length)return;
-  const a=cards[0].getBoundingClientRect(),b=cards[cards.length-1].getBoundingClientRect(),sy=scrollY,sx=scrollX;
-  const vw=innerWidth,wide=vw>=900;
-  W=document.documentElement.scrollWidth;H=Math.max(document.documentElement.scrollHeight,innerHeight);
-  const colW=b.right-a.left;
-  s=Math.max(wide?colW*3:vw*2,600)/1536;
-  /* celular: o anel nasce logo acima dos botões; desktop: o horizonte fica logo abaixo deles */
-  const tx=(a.left+b.right)/2+sx, ty=b.bottom+sy+(wide?70:58);
-  ox=tx-CX*s;oy=ty-CY*s;
-  img.style.transform=`translate(${ox}px,${oy}px) scale(${s})`;
-  dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cv.style.height=H+'px';
-  box.classList.add('on');if(still)frame(0);
+  W=stage.clientWidth;H=stage.clientHeight;if(!W)return;
+  const cs=W/1080;q=cs*K;ox=cs*AX-CX*q;oy=cs*AY-CY*q;
+  img.style.transform=`translate(${ox}px,${oy}px) scale(${q})`;
+  dpr=Math.min(devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  if(still)frame(0);
 }
 function frame(t){
-  const T=t/1000;x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
-  x.setTransform(dpr*s,0,0,dpr*s,dpr*ox,dpr*oy);x.globalCompositeOperation='lighter';
-  /* disco de acreção lenteado: arcos acima do horizonte, girando */
-  for(let i=0;i<7;i++){
-    const rx=R*1.5+i*48,ry=rx*.42;x.setLineDash([rx*.35,rx*.55]);x.lineDashOffset=-T*(60/(1+i*.35));
-    x.strokeStyle=`rgba(167,139,250,${.16-i*.016})`;x.lineWidth=2.2-i*.18;x.beginPath();x.ellipse(CX,DISK,rx,ry,0,Math.PI,2*Math.PI);x.stroke();
+  const T=t/1000;x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,cv.width,cv.height);
+  x.setTransform(dpr*q,0,0,dpr*q,dpr*ox,dpr*oy);x.globalCompositeOperation='lighter';
+  /* disco de acreção lenteado girando: roxo de um lado, rosa do outro */
+  for(let i=0;i<6;i++){
+    const rx=R*1.45+i*44,ry=rx*.42,g=x.createLinearGradient(CX-rx,0,CX+rx,0);
+    g.addColorStop(0,rgba(0,.2-i*.025));g.addColorStop(.5,`rgba(255,236,248,${.22-i*.03})`);g.addColorStop(1,rgba(1,.2-i*.025));
+    x.setLineDash([rx*.35,rx*.55]);x.lineDashOffset=-T*(60/(1+i*.35));x.strokeStyle=g;x.lineWidth=2.4-i*.2;
+    x.beginPath();x.ellipse(CX,DISK,rx,ry,0,Math.PI,2*Math.PI);x.stroke();
   }
   x.setLineDash([]);
-  /* fluxo ao longo do horizonte, entrando nos dois lados */
+  /* matéria correndo no horizonte para o centro */
   for(let k=0;k<2;k++){const dir=k?1:-1;
-    for(let i=0;i<5;i++){const ph=((T*.18+i/5)%1),d=(1-ph)*620+R;const xx=CX+dir*d;
-      const g=x.createLinearGradient(xx,0,xx-dir*120,0);g.addColorStop(0,'rgba(244,243,248,0)');g.addColorStop(.5,`rgba(244,243,248,${.45*ph})`);g.addColorStop(1,'rgba(244,243,248,0)');
-      x.fillStyle=g;x.fillRect(Math.min(xx,xx-dir*120),DISK-1.5,120,3);}
+    for(let i=0;i<4;i++){const ph=((T*.2+i/4)%1),d=(1-ph)*430+R,xx=CX+dir*d;
+      const g=x.createLinearGradient(xx,0,xx-dir*110,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,rgba(k,.6*ph));g.addColorStop(1,'rgba(0,0,0,0)');
+      x.fillStyle=g;x.fillRect(Math.min(xx,xx-dir*110),DISK-1.5,110,3);}
   }
-  /* anel de fótons: pulso + ponto de luz orbitando */
-  const pulse=.5+.5*Math.sin(T*1.6);
-  x.strokeStyle=`rgba(244,243,248,${.25+.35*pulse})`;x.lineWidth=2.5+pulse*1.5;x.shadowColor='#A78BFA';x.shadowBlur=18;
-  x.beginPath();x.arc(CX,CY+6,R,Math.PI*1.02,Math.PI*1.98);x.stroke();x.shadowBlur=0;
-  const oa=Math.PI+((T*.55)%1)*Math.PI,px=CX+Math.cos(oa)*R,py=CY+6+Math.sin(oa)*R;
-  const rg=x.createRadialGradient(px,py,0,px,py,26);rg.addColorStop(0,'rgba(244,243,248,.9)');rg.addColorStop(1,'rgba(167,139,250,0)');x.fillStyle=rg;x.beginPath();x.arc(px,py,26,0,7);x.fill();
-  /* matéria em espiral: órbitas elípticas, mais rápidas perto do centro */
+  /* anel de fótons pulsando + luz orbitando */
+  const pulse=.5+.5*Math.sin(T*1.6),rg0=x.createLinearGradient(CX-R,0,CX+R,0);
+  rg0.addColorStop(0,rgba(0,.5+.4*pulse));rg0.addColorStop(.5,`rgba(255,236,248,${.5+.4*pulse})`);rg0.addColorStop(1,rgba(1,.5+.4*pulse));
+  x.strokeStyle=rg0;x.lineWidth=2.5+pulse*1.5;x.beginPath();x.arc(CX,CY+6,R,Math.PI*1.02,Math.PI*1.98);x.stroke();
+  const f=(T*.5)%1,oa=Math.PI+f*Math.PI,px=CX+Math.cos(oa)*R,py=CY+6+Math.sin(oa)*R;
+  const rg=x.createRadialGradient(px,py,0,px,py,24);rg.addColorStop(0,'rgba(255,236,248,.95)');rg.addColorStop(1,rgba(f,0));x.fillStyle=rg;x.beginPath();x.arc(px,py,24,0,7);x.fill();
+  /* partículas em espiral */
   for(const p of P){
-    if(!still){p.a+=.016*Math.pow(260/p.rx,1.5);p.rx-=.12*(300/p.rx);}
+    if(!still){p.a+=.016*Math.pow(220/p.rx,1.5);p.rx-=.1*(260/p.rx);}
     if(p.rx<R*1.05)Object.assign(p,spawn(false));
     const px=CX+Math.cos(p.a)*p.rx,py=DISK+Math.sin(p.a)*p.rx*p.tilt;
-    const behind=Math.sin(p.a)<0&&Math.abs(px-CX)<R; if(behind)continue;
-    const near=1-Math.min(1,(p.rx-R)/560);
-    x.fillStyle=p.hue>.7?`rgba(244,243,248,${.35+.5*near})`:`rgba(167,139,250,${.3+.5*near})`;
+    if(Math.sin(p.a)<0&&Math.abs(px-CX)<R)continue;
+    const near=1-Math.min(1,(p.rx-R)/320),side=Math.min(1,Math.max(0,(px-CX)/(2*R)+.5));
+    x.fillStyle=p.w?`rgba(255,236,248,${.35+.5*near})`:rgba(side,.35+.5*near);
     x.beginPath();x.arc(px,py,p.sz*(1+near),0,7);x.fill();
   }
-  /* sombra do horizonte por cima de tudo */
-  x.globalCompositeOperation='source-over';x.save();x.beginPath();x.rect(CX-R*1.2,CY-R*1.3,R*2.4,DISK-1-(CY-R*1.3));x.clip();const sh=x.createRadialGradient(CX,CY+6,R*.55,CX,CY+6,R*.93);sh.addColorStop(0,'rgba(8,8,12,.95)');sh.addColorStop(1,'rgba(8,8,12,0)');x.fillStyle=sh;x.beginPath();x.arc(CX,CY+6,R*.93,0,7);x.fill();x.restore();
   if(!still)requestAnimationFrame(frame);
 }
-addEventListener('resize',place);
-if(document.readyState==='complete')place();else addEventListener('load',place);
-document.fonts&&document.fonts.ready.then(place);
+new ResizeObserver(place).observe(stage);
 if(!still)requestAnimationFrame(frame);
 }
 </script>
