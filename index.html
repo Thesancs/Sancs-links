@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fundo.jpg" as="image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* SANCS Brand Book v1.0 — Event Horizon, Dark Matter, Singularity Violet, Spectral Light, Cosmic Silver, Absolute Light */
 :root{--eh:#08080C;--dm:#17171F;--vi:#7047EB;--sp:#A78BFA;--si:#AAAAB8;--al:#F4F3F8;--line:#2A2A36}
@@ -39,7 +39,7 @@ h1,p{margin:0}
 .again:focus-visible{outline-offset:-6px}
 
 main{position:relative;padding:0 16px calc(24px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto}
-h1{font:500 14px/1.3 "Space Grotesk",sans-serif;color:var(--si);text-align:center;margin:4px 0 16px}
+h1{font:400 clamp(12px,3.45vw,15px)/1.3 "Michroma",sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;color:var(--al);text-align:center;margin:6px 0 18px}
 /* vidro SANCS: Dark Matter translúcido sobre um campo violeta */
 main{isolation:isolate}
 main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60px;height:300px;background:radial-gradient(40% 46% at 22% 45%,rgba(126,17,230,.55),transparent 70%),radial-gradient(36% 44% at 80% 60%,rgba(255,0,102,.38),transparent 70%);filter:blur(22px);pointer-events:none}
@@ -48,12 +48,12 @@ main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60
 .app+.app{margin-top:12px}
 .app span{flex:1;min-width:0}
 .app img{display:block;width:auto;height:26px;max-width:100%}
-.app b{display:block;margin-top:8px;font-size:clamp(13px,3.9vw,14px);font-weight:500;color:var(--si);text-wrap:balance}
+.app b{display:block;margin-top:8px;font:600 clamp(14px,4.1vw,17px)/1.2 "Rajdhani",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--si);text-wrap:balance}
 .go{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:6px;background:var(--vi);color:var(--al)}
 .go svg{width:18px;height:18px}
 .app:active{transform:scale(.98)}
 .me{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
-.me a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:8px;color:var(--al);text-decoration:none;font-size:14px;transition:border-color .2s}
+.me a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:8px;color:var(--al);text-decoration:none;font:700 16px/1 "Rajdhani",sans-serif;text-transform:uppercase;letter-spacing:.08em;transition:border-color .2s}
 .me svg{width:22px;height:22px;color:var(--sp)}
 @media (hover:hover){.app:hover,.me a:hover{border-color:rgba(167,139,250,.6)}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:var(--dm)}}
@@ -63,10 +63,11 @@ main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60
  .film{height:100vh}
  .film video,.film .stage{left:50%;top:50%;width:min(100%,75vh);transform:translate(-50%,-50%);-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent)}
  main{width:100%;margin:0;padding:0 40px 0 0;max-width:560px}
-  h1{text-align:left;font-size:18px;margin-bottom:24px}
+  h1{text-align:left;font-size:19px;margin-bottom:24px}
  .app{min-height:104px;padding:20px 20px 20px 28px}
  .app img{height:34px}
- .app b{font-size:16px}
+ .app b{font-size:19px}
+ .me a{font-size:17px}
 }
 </style>
 </head>
