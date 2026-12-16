@@ -31,11 +31,7 @@
       "source": "/ig-vendsait",
       "destination": "https://www.instagram.com/vendsait/",
       "permanent": false
-    },
-    {
-      "source": "/whatsapp",
-      "destination": "https://wa.me/5519974210646",
-      "permanent": false
     }
-  ]
+  ],
+  "cleanUrls": true
 }
