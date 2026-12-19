@@ -39,7 +39,7 @@ h1,p{margin:0}
 .again:focus-visible{outline-offset:-6px}
 
 main{position:relative;padding:0 16px calc(24px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto}
-h1{font:400 clamp(12px,3.45vw,15px)/1.3 "Michroma",sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;color:var(--al);text-align:center;margin:6px 0 18px}
+h1{font:400 calc(clamp(12px,3.45vw,15px)*var(--fit,1))/1.3 "Michroma",sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;color:var(--al);text-align:center;margin:6px 0 18px}
 /* vidro SANCS: Dark Matter translúcido sobre um campo violeta */
 main{isolation:isolate}
 main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60px;height:380px;background:radial-gradient(40% 46% at 22% 45%,rgba(126,17,230,.55),transparent 70%),radial-gradient(36% 44% at 80% 60%,rgba(255,0,102,.38),transparent 70%),radial-gradient(34% 30% at 35% 98%,rgba(37,211,102,.3),transparent 70%);filter:blur(22px);pointer-events:none}
@@ -53,7 +53,7 @@ main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60
 .go svg{width:18px;height:18px}
 .app:active{transform:scale(.98)}
 .me{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
-.app em{display:block;font:400 clamp(17px,5vw,21px)/1.25 "Michroma",sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.02em;color:var(--al)}
+.app em{display:block;font:400 calc(clamp(17px,5vw,21px)*var(--fit,1))/1.25 "Michroma",sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.02em;color:var(--al)}
 /* cada card no vidro, tingido com a cor da própria marca */
 .app{--c:112,71,235}
 .app.mk{--c:126,17,230}
@@ -63,6 +63,7 @@ main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60
 .app .go{background:rgb(var(--c))}
 .app.com .go{color:#04140d}
 .app em{display:flex;align-items:center;gap:10px}
+.app em [data-fit]{flex:1;min-width:0;white-space:nowrap}
 .app em .wa{flex:none;width:1.25em;height:1.25em;color:rgb(37,211,102)}
 .me a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:8px;color:var(--al);text-decoration:none;font:700 16px/1 "Rajdhani",sans-serif;text-transform:uppercase;letter-spacing:.08em;transition:border-color .2s}
 .me svg{width:22px;height:22px;color:var(--sp)}
@@ -98,7 +99,7 @@ main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60
 </div>
 
 <main id="links">
-  <h1>Conheça minhas ferramentas</h1>
+  <h1 data-fit>Conheça minhas ferramentas</h1>
 
   <a class="app glass mk" href="https://ig.me/m/marketynia">
     <span><img src="marketyn.svg" alt="Marketyn"><b>Sua agência de marketing com IA</b></span>
@@ -110,7 +111,7 @@ main::before{content:"";position:absolute;z-index:-1;left:-15%;right:-15%;top:60
   </a>
 
   <a class="app glass com" href="https://sancs-links.vercel.app/comunidade">
-    <span><em><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.3-.4.5-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4-.1.6.6 1 1.4 1.8 2.4 2.4.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .6-.2 1.3-.7 1.7-.6.5-1.4.6-2.2.4-1.6-.4-3.1-1.4-4.3-2.6s-2.2-2.7-2.6-4.3c-.2-.8 0-1.6.6-2.1z"/></svg>Comunidade</em><b>Fale comigo direto · R$ 4,99</b></span>
+    <span><em><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z"/><path fill="currentColor" d="M8.7 7.3c.3-.4.5-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.4-.1.6.6 1 1.4 1.8 2.4 2.4.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .6-.2 1.3-.7 1.7-.6.5-1.4.6-2.2.4-1.6-.4-3.1-1.4-4.3-2.6s-2.2-2.7-2.6-4.3c-.2-.8 0-1.6.6-2.1z"/></svg><span data-fit>Comunidade</span></em><b>Fale comigo direto · R$ 4,99</b></span>
     <i class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i>
   </a>
 
@@ -189,6 +190,21 @@ function frame(t){
 }
 new ResizeObserver(place).observe(stage);
 if(!still)requestAnimationFrame(frame);
+}
+</script>
+<script>
+{
+/* Ajusta o texto ao espaço: no navegador do Instagram e em celulares com "tamanho da fonte" aumentado,
+   o texto fica maior que o previsto e era cortado. Aqui ele diminui só o necessário para caber numa linha. */
+const els=[...document.querySelectorAll('[data-fit]')];
+const fit=()=>{for(const el of els){
+  const box=el.closest('em')||el;box.style.setProperty('--fit',1);
+  let k=1;
+  for(let i=0;i<40&&el.scrollWidth>el.clientWidth+1&&k>.4;i++){k*=.96;box.style.setProperty('--fit',k)}
+}};
+fit();
+if(document.fonts)document.fonts.ready.then(fit);
+addEventListener('resize',fit);addEventListener('load',fit);
 }
 </script>
 </body>
