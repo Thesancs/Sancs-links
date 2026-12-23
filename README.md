@@ -1,6 +1,6 @@
 # Sancs AI Links
 
-Página de links da bio do @sancs_ai, com abertura animada e atalhos para a Marketyn e a Vendsait.
+Página de links da bio do @sancs_ai, com abertura animada e a Comunidade SANCS como oferta principal. Os outros produtos são vendidos dentro dela.
 
 Os links curtos (`/marketyn`, `/vendsait`, `/instagram`, `/dm`, `/ig-marketyn`, `/ig-vendsait`) ficam no `vercel.json`. Para trocar um destino, edite só esse arquivo.
 
